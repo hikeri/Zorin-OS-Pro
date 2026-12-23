@@ -456,7 +456,7 @@ elif [ "$version" = "18" ]; then
 			exit 1
 		fi
 		# Install flatpak packages individually to allow user to choose which to install
-		flatpak_packages_18="org.nickvision.money com.usebottles.bottles io.github.seadve.Kooha com.rafaelmardojai.Blanket nl.hjdskes.gcolor3 org.ardour.Ardour org.darktable.Darktable org.audacityteam.Audacity org.kde.krita org.gnome.BreakTimer org.gabmus.gfeeds fr.handbrake.ghb com.github.johnfactotum.Foliate org.inkscape.Inkscape com.obsproject.Studio org.mixxx.Mixxx io.github.OpenToonz org.kde.kdenlive org.videolan.VLC com.github.xournalpp.xournalpp net.scribus.Scribus org.blender.Blender"
+		flatpak_packages_18=""
 		for package in $flatpak_packages_18; do
 			if ! flatpak install flathub ${no_confirm} "$package"; then
 				echo "Warning: Failed to install Flatpak package $package. Continuing with remaining packages..."
